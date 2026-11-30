@@ -49,7 +49,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 
 ## E. Spēles ekrāna makets
 
-[Atvērt plānotā ekrāna maketu](images/ekrana-makets.svg)
+[Atvērt plānotā ekrāna maketu](Masterpice.png)
 
 ![Plānotais spēles ekrāns: augšā redzami punkti un pīļu skaits, vidū lidojoša pīle un tēmēklis, bet apakšā — vadības norāde un spēles laukuma robeža.](images/ekrana-makets.svg)
 
