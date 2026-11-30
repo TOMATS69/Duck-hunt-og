@@ -112,4 +112,4 @@ Loģika vispirms pārbauda, vai mēģinājums vēl notiek, un tad salīdzina tē
 
 - Iedvesmas spēles apraksts: [Duck Hunt — Wikipedia](https://en.wikipedia.org/wiki/Duck_Hunt).
 - Markdown atgādne: [README.md File — GeeksforGeeks](https://www.geeksforgeeks.org/git/what-is-readme-md-file/).
-- Paša veidots plānotās spēles makets: [images/ekrana-makets.svg](Masterpice.png).
+- Paša veidots plānotās spēles makets: [Masterpice.png](Masterpice.png).
