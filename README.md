@@ -4,11 +4,11 @@
 **Plānotā valoda:** C++  
 **Žanrs:** vienkārša arkādes mērķēšanas spēle
 
-## A. Nosaukums un spēles ideja
+## 1. Nosaukums un spēles ideja
 
 Iedvesmu gūstu no [Duck Hunt spēles apraksta](https://en.wikipedia.org/wiki/Duck_Hunt), kurā spēlētājs mēģina trāpīt lidojošiem mērķiem. *Pīļu mednieks: Mazais poligons* būs 2D arkādes spēle, kurā spēlētājs ar tastatūru vada tēmēkli un šauj uz ekrānā lidojošām pīlēm. Galvenais uzdevums ir trāpīt vismaz septiņām no desmit pīlēm un iegūt pēc iespējas vairāk punktu. Spēle paredzēta iesācējiem un ikvienam, kam patīk īsas, vienkāršas refleksu spēles. Saglabāšu oriģinālās idejas — kustīgu pīli, tēmēšanu un šāvienu —, bet vienkāršošu vadību, grafiku un spēles norisi: nebūs gaismas pistoles, suņa, vairāku pīļu vienlaikus vai sarežģītu līmeņu.
 
-## B. Mērķis, noteikumi un spēles cikls
+## 2. Mērķis, noteikumi un spēles cikls
 
 Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāpījums dod **100 punktus**; lai uzvarētu, jātrāpa vismaz 7 pīlēm (700 punkti). Katru pīli var mēģināt nomedīt vienu reizi: nospiežot šāviena taustiņu, tiek pārbaudīts, vai tēmēklis pārklājas ar pīli. Ja pārklājas, pīle ir trāpīta; ja ne, tas ir netrāpījums. Pīle, kas aizlido ārpus laukuma, arī skaitās netrāpīta. Pēc desmit pīlēm mēģinājums beidzas — rezultāts nosaka uzvaru vai zaudējumu. **Enter** sāk jaunu mēģinājumu, bet **R** pēc spēles beigām ļauj to atkārtot.
 
@@ -20,7 +20,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 4. Spēle parāda trāpījumu vai netrāpījumu un palaiž nākamo pīli; aizlidojusi pīle arī tiek ieskaitīta kā netrāpījums.
 5. Pēc 10 pīlēm spēle parāda punktus un uzvaras vai zaudējuma paziņojumu; **R** sāk atkārtotu mēģinājumu.
 
-## C. Vadība
+## 3. Vadība
 
 | Darbība | Taustiņš | Rezultāts |
 |---|---|---|
@@ -29,7 +29,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 | Šaut uz pašreizējo pīli | Space | Pārbauda trāpījumu; pīle tiek atrisināta un sākas nākamā. |
 | Atkārtot mēģinājumu pēc beigām | R | Rezultāts un skaitītāji tiek atiestatīti, un spēle sākas no jauna. |
 
-## D. Spēles objekti un mehānikas
+## 4. Spēles objekti un mehānikas
 
 | Objekts | Uzdevums | Uzvedība vai mijiedarbība |
 |---|---|---|
@@ -37,6 +37,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 | Tēmēklis | Spēlētāja vadīts objekts | Pārvietojas ar bulttaustiņiem; Space pārbauda tā pārklāšanos ar pīli. |
 | Spēles lauks | Nosaka kustības robežas | Ierobežo tēmēkļa kustību; pīle, kas šķērso lauka malu, tiek uzskatīta par aizlidojušu. |
 | Rezultāta josla | Parāda spēles informāciju | Attēlo punktus, trāpījumus un atlikušo pīļu skaitu; spēles beigās rāda iznākumu. |
+| Medību suns | Kustigs objekts | Savāc pīles ko esi savācis. |
 
 **Galvenās mehānikas:**
 
@@ -47,15 +48,13 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 
 **Sadursmes piemērs:** kad spēlētājs nospiež **Space**, programma salīdzina tēmēkļa centru ar pīles taisnstūrveida robežām. Ja tēmēkļa punkts atrodas pīles robežās, tas ir trāpījums: rezultātam pieskaita 100 punktus, trāpījumu skaitu palielina par vienu, un pašreizējā pīle pazūd. Ja punkts atrodas ārpus robežām, tas ir netrāpījums; punktus nepiešķir, taču šī pīle tik un tā tiek pabeigta un spēle palaiž nākamo.
 
-## E. Spēles ekrāna makets
+## 5. Spēles ekrāna makets
 
-[Atvērt plānotā ekrāna maketu](Masterpice.png)
+
 
 ![Plānotais spēles ekrāns: augšā redzami punkti un pīļu skaits, vidū lidojoša pīle un tēmēklis, bet apakšā — vadības norāde un spēles laukuma robeža.](Masterpice.png)
 
-Makets ir **mans plānotās spēles skices attēls**, nevis Duck Hunt ekrānuzņēmums. Laukuma augšā redzams rezultāts un atlikušo pīļu skaits, centrā — pīle un spēlētāja vadītais tēmēklis, apakšā — Space vadības norāde. Robežlīnija parāda spēles laukumu.
-
-## F. Īss tehniskais plāns C++
+## 6. Īss tehniskais plāns C++
 
 Spēli plānoju izstrādāt **C++** valodā. Grafikas rīku izvēli precizēšu C++ stundās.
 
@@ -78,7 +77,7 @@ ja ducksRemaining ir 0, parādi uzvaru, ja trāpījumi ir vismaz 7; citādi par�
 
 Loģika vispirms pārbauda, vai mēģinājums vēl notiek, un tad salīdzina tēmēkļa pozīciju ar pīles robežām. Pēc katra šāviena tiek atjaunoti rezultāta un atlikušā mērķu skaita dati; kad pīļu vairs nav, spēle pārbauda, vai trāpījumu pietiek uzvarai.
 
-## G. Minimālā spēlējamā versija un darba plāns
+## 7. Minimālā spēlējamā versija un darba plāns
 
 **MVP funkcijas:**
 
@@ -100,7 +99,7 @@ Loģika vispirms pārbauda, vai mēģinājums vēl notiek, un tad salīdzina tē
 - Pievienot vairākus pīļu ātrumus un grūtības līmeņus.
 - Pievienot skaņas efektus un animētu trāpījuma efektu.
 
-## H. Pārbaudes plāns
+## 8. Pārbaudes plāns
 
 | Situācija vai sākuma stāvoklis | Spēlētāja darbība | Sagaidāmais rezultāts |
 |---|---|---|
@@ -109,7 +108,7 @@ Loģika vispirms pārbauda, vai mēģinājums vēl notiek, un tad salīdzina tē
 | Tēmēklis ir ārpus pīles robežām. | Nospiež Space. | Punkti nemainās, netrāpījums pieaug par 1 un tiek palaista nākamā pīle. |
 | Spēlēti visi 10 mērķi un trāpīts tieši 6 reizes. | Sagaida beigu ekrānu un nospiež R. | Tiek parādīts zaudējums; pēc R sākas jauns mēģinājums ar 0 punktiem un 10 pīlēm. |
 
-## I. Avoti
+## 9. Avoti
 
 - Iedvesmas spēles apraksts: [Duck Hunt — Wikipedia](https://en.wikipedia.org/wiki/Duck_Hunt).
 - Markdown atgādne: [README.md File — GeeksforGeeks](https://www.geeksforgeeks.org/git/what-is-readme-md-file/).
