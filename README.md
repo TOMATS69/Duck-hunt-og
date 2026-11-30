@@ -51,7 +51,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 
 [Atvērt plānotā ekrāna maketu](Masterpice.png)
 
-![Plānotais spēles ekrāns: augšā redzami punkti un pīļu skaits, vidū lidojoša pīle un tēmēklis, bet apakšā — vadības norāde un spēles laukuma robeža.](images/ekrana-makets.svg)
+![Plānotais spēles ekrāns: augšā redzami punkti un pīļu skaits, vidū lidojoša pīle un tēmēklis, bet apakšā — vadības norāde un spēles laukuma robeža.](Masterpice.png)
 
 Makets ir **mans plānotās spēles skices attēls**, nevis Duck Hunt ekrānuzņēmums. Laukuma augšā redzams rezultāts un atlikušo pīļu skaits, centrā — pīle un spēlētāja vadītais tēmēklis, apakšā — Space vadības norāde. Robežlīnija parāda spēles laukumu.
 
