@@ -52,7 +52,7 @@ Spēlētājam vienā mēģinājumā jānomērķē uz **10 pīlēm**. Katrs trāp
 
 
 
-![Plānotais spēles ekrāns: augšā redzami punkti un pīļu skaits, vidū lidojoša pīle un tēmēklis, bet apakšā — vadības norāde un spēles laukuma robeža.](Masterpice.png)
+![Speles piemers.](Masterpice.png)
 
 ## 6. Īss tehniskais plāns C++
 
@@ -112,4 +112,4 @@ Loģika vispirms pārbauda, vai mēģinājums vēl notiek, un tad salīdzina tē
 
 - Iedvesmas spēles apraksts: [Duck Hunt — Wikipedia](https://en.wikipedia.org/wiki/Duck_Hunt).
 - Markdown atgādne: [README.md File — GeeksforGeeks](https://www.geeksforgeeks.org/git/what-is-readme-md-file/).
-- Paša veidots plānotās spēles makets: [images/ekrana-makets.svg](images/ekrana-makets.svg).
+- Paša veidots plānotās spēles makets: [images/ekrana-makets.svg](Masterpice.png).
